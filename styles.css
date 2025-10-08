@@ -1,0 +1,129 @@
+
+/* ---------- Global Styles ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", Arial, sans-serif;
+    background-color: #f9f9f9;
+    color: #222;
+    line-height: 1.7;
+}
+
+/* ---------- Header Section ---------- */
+header {
+    background: linear-gradient(135deg, #333, #444);
+    color: #fff;
+    text-align: center;
+    padding: 40px 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+header h1 {
+    font-size: 2rem;
+    margin-top: 10px;
+    font-weight: 600;
+}
+
+header .tagline {
+    font-size: 0.95rem;
+    color: #ccc;
+    margin-top: 5px;
+}
+
+.profile-pic {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    border: 3px solid #fff;
+    box-shadow: 0 0 8px rgba(255, 255, 255, 0.3);
+}
+
+/* ---------- Section Styling ---------- */
+section {
+    background: #fff;
+    margin: 25px auto;
+    padding: 25px 40px;
+    max-width: 900px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+section:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+}
+
+h2 {
+    color: #111;
+    margin-bottom: 10px;
+    font-size: 1.4rem;
+    border-bottom: 2px solid #0078ff;
+    display: inline-block;
+    padding-bottom: 4px;
+}
+
+h3 {
+    color: #333;
+    margin-top: 15px;
+    font-size: 1.1rem;
+}
+
+p {
+    margin-top: 5px;
+    font-size: 0.95rem;
+}
+
+ul {
+    list-style-type: square;
+    margin-left: 20px;
+    margin-top: 8px;
+}
+
+ul li {
+    margin: 5px 0;
+}
+
+/* ---------- Contact Section ---------- */
+a {
+    color: #0078ff;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+a:hover {
+    color: #0056cc;
+    text-decoration: underline;
+}
+
+/* ---------- Footer ---------- */
+footer {
+    background: #333;
+    color: #eee;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 0.9rem;
+    margin-top: 30px;
+    letter-spacing: 0.3px;
+}
+
+/* ---------- Responsive Design ---------- */
+@media (max-width: 768px) {
+    section {
+        padding: 20px;
+        margin: 15px;
+    }
+
+    header h1 {
+        font-size: 1.6rem;
+    }
+
+    .profile-pic {
+        width: 75px;
+        height: 75px;
+    }
+}
